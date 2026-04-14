@@ -68,20 +68,21 @@ We infer tensions ratios by inverting junctional equilibrium relations
 
 ### Credits, contact, citations
 If you use this tool, please cite the associated preprint.
-Do not hesitate to contact Sacha Ichbiah and Hervé Turlier for practical questions and applications. 
+Do not hesitate to contact Hervé Turlier for practical questions and applications. 
 We hope that **foambryo2d** could help biologists and physicists to shed light on the mechanical aspects of early development.
 
 ```
 @article {Yamamoto2023.03.07.531437,
-	author = {Yamamoto, Kazunori and Ichbiah, Sacha and Pinto, Joana and Delbary, Fabrice and Goehring, Nathan and Turlier, Herv{\'e} and Charras, Guillaume},
-	title = {Dissecting the subcellular forces sculpting early C. elegans embryos},
+	author = {Yamamoto, Kazunori and Ichbiah, Sacha and Perez, Matthieu and Borrego-Pinto, Joana and Delbary, Fabrice and Goehring, Nate and Turlier, Herv{\'e} and Charras, Guillaume},
+	title = {Spatiotemporal mapping of the contractile and adhesive forces sculpting early C. elegans embryos},
 	elocation-id = {2023.03.07.531437},
-	year = {2023},
+	year = {2025},
 	doi = {10.1101/2023.03.07.531437},
 	publisher = {Cold Spring Harbor Laboratory},
-	abstract = {Embryo shape is governed by the mechanics of individual cells, the strength of intercellular interactions, and geometrical constraints. Models in which cells interact through surface tensions successfully predict cell arrangement within aggregates. However, predicting cell shape dynamics remains challenging because of difficulties in measuring temporal changes in tensions. Here, we dissect the spatiotemporal changes in cellular surface tensions that sculpt the early nematode embryo, using AFM measurements and inverse modeling. We validate a hybrid tension inference pipeline that combines dynamic information from cell geometry and cortical myosin enrichment. The inferred spatiotemporal tensions allow prediction of morphogenesis in wild-type embryos as well as phenotypic changes arising from protein depletion. We further uncover a direct and non-affine contribution of cadherins to cell contact tensions, whose magnitude is comparable to cadherins{\textquoteright} indirect contribution via actomyosin regulation. Overall, our inference pipeline allows characterization of the forces underlying morphogenesis and their relationship to molecular processes.Competing Interest StatementThe authors have declared no competing interest.},
-	URL = {https://www.biorxiv.org/content/early/2023/03/09/2023.03.07.531437},
-	eprint = {https://www.biorxiv.org/content/early/2023/03/09/2023.03.07.531437.full.pdf},
+	abstract = {Embryo shape is determined by individual cell mechanics, intercellular interaction strength, and geometrical constraints. Models based on surface tensions at cell interfaces can predict 3D static cellular arrangements within aggregates. However, predicting the dynamics of such arrangements is challenging due to difficulties in measuring temporal changes in tensions. Here, we characterise the spatiotemporal changes in cellular tensions shaping the early nematode embryo using AFM, live microscopy, and tension inference. Using excoriated embryos, we validate a hybrid inference pipeline that calibrates relative inferred tensions temporally using cortical myosin enrichment and absolute tensions using AFM measurements. Applied to embryos within their native shell, we infer a spatiotemporal map of absolute tensions, revealing that ABa, ABp, and EMS compaction is driven by increased tension at free surfaces, while P2{\textquoteright}s initial exclusion is due to high tension at intercellular contacts. We uncover a direct and non-affine contribution of cadherins to cell-cell contact tension, comparable to cadherins{\textquoteright} indirect contribution via actomyosin regulation.HighlightsP lineage cells have lower cortical tensions than AB lineage cellsEnrichment of Myosin-II at the cell cortex is a good predictor of cell-medium tension but is not sufficient to determine tension at cell-cell contacts.Myosin-informed tension inference allows determination of the spatiotemporal evolution of all surface tensions within the embryo.ABa, ABp, and EMS compact due to high tensions at their cell-medium interfaces compared to their cell-cell interfaces, while P2 is initially excluded due to high cell-cell contact tensions.Cadherins contribute directly in a non-linear way by reducing cell-cell contact tension by nearly 50\%.Open Access For the purpose of Open Access, the author has applied a CC BY public copyright license to any Author Accepted Manuscript version arising from this submission.Competing Interest StatementThe authors have declared no competing interest.Grant-in-Aid for JSPS Fellows, 16J09469Uehara Memorial Foundation, https://ror.org/00gc20a07European Research Council, CoG-647186Cancer Research UK, FC001086Medical Research Council, FC001086Wellcome Trust, FC001086European Research Council, Grant agreement No. 949267NIH Office of Research Infrastructure Programs, P40 OD010440},
+	issn = {2692-8205},
+	URL = {https://www.biorxiv.org/content/early/2025/07/01/2023.03.07.531437},
+	eprint = {https://www.biorxiv.org/content/early/2025/07/01/2023.03.07.531437.full.pdf},
 	journal = {bioRxiv}
 }
 ```
