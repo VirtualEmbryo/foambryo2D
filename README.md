@@ -1,6 +1,7 @@
 ### foambryo-2d
 
 [![CC BY-NC-SA 4.0][cc-by-nc-sa-shield]][cc-by-nc-sa]
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19570028.svg)](https://doi.org/10.5281/zenodo.19570028)
 
 **foambryo-2d** is a python package based on Polyscope designed to infer surface tensions in 2D epithelial-cell-clusters `pip install foambryo-2d` It is the lightweight 2D adaptation of the 3d force-inference software [foambryo](todo), available soon.
 
