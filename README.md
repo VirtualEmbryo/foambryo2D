@@ -1,9 +1,15 @@
 ### foambryo-2d
 
+> **This repository is frozen (October 2026): it receives no further changes or releases.** Its 2D tension inference now lives in [foambryo](https://github.com/VirtualEmbryo/foambryo) 0.8.0, through the same functions as in 3D: `foambryo.infer_tensions`, `infer_pressures` and `infer_forces` take a 2D mesh made by [delaunay-watershed](https://github.com/VirtualEmbryo/delaunay-watershed) 0.8.0 from a label image, and the `foambryo` command line and viewer take 2D masks and meshes. Install it with `pip install foambryo`, which installs delaunay-watershed too. The 2D interface is provisional until a foambryo release declares it stable.
+>
+> foambryo's defaults in 2D differ from this repository's: the junction angles are read on circular arcs fitted to the interfaces (`angle_reading="arc"`; `"chord"` reads them as this repository did), the pressures come from Laplace's law on those arcs, and junctions on the image border are left out. For cells compressed by a shell, as in an embryo inside its eggshell, the tensions are read with the chord, as this repository read them, and no pressures are computed; which reading and which pressures to trust is explained in foambryo's documentation, [Two-dimensional tissues](https://virtualembryo.github.io/foambryo/user-guide/two-dimensional-tissues/); the changes are in foambryo's [CHANGELOG](https://github.com/VirtualEmbryo/foambryo/blob/v0.8.0/CHANGELOG.md).
+>
+> foambryo-2d itself was never published on PyPI. Its code can still be installed from this repository: `pip install git+https://github.com/VirtualEmbryo/foambryo2D`.
+
 [![CC BY-NC-SA 4.0][cc-by-nc-sa-shield]][cc-by-nc-sa]
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19570028.svg)](https://doi.org/10.5281/zenodo.19570028)
 
-**foambryo-2d** is a python package based on Polyscope designed to infer surface tensions in 2D epithelial-cell-clusters `pip install foambryo-2d` It is the lightweight 2D adaptation of the 3d force-inference software [foambryo](todo), available soon.
+**foambryo-2d** is a python package based on Polyscope designed to infer surface tensions in 2D epithelial-cell-clusters. It is the lightweight 2D adaptation of the 3d force-inference software [foambryo](todo), available soon.
 
 We rely on [delaunay-watershed](https://github.com/VirtualEmbryo/delaunay_watershed_2d), a tool we designed to reconstruct efficiently multimaterial meshes from instance segmentations. From these multimaterial meshes, we can efficiently and robustly extract junctional angles and invert **Young-Dupré** laws, to find back the physical parameters involved in the mechanical equilibrium: **surface tensions** $\gamma_{ij}$.
 
@@ -14,10 +20,6 @@ Load an instance segmentation, reconstruct its multimaterial mesh, infer and vis
 <img src="Figures_readme/image_inference.png" alt="drawing" width="600"/>
 
 
-
-```shell
-pip install foambryo-2d
-```
 
 ```py
 from dw2d import geometry_reconstruction_2d
@@ -38,7 +40,7 @@ plot_tension_inference(Mesh,dict_tensions)
 
 ### Installation
 
-`pip install foambryo2d`
+foambryo-2d was never on PyPI: see the notice at the top of this page.
 
 
 ### API and Documentation
